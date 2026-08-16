@@ -1,0 +1,199 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: black;
+    margin:0;
+}
+.main{
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    text-align: center;
+    color:#FFF1D1;
+}
+.name{
+    font-size: 80px;
+    font-family: "Playwrite DE SAS", cursive;
+
+    animation-name: pullup;
+    animation-duration: 2s;
+}
+.role{
+    color:#FFF1D1;
+    margin-left: 0;
+    font-family: "Playwrite DE SAS", cursive;
+}
+.btnDiv{
+    text-align: center;
+    margin-top: 60px;
+}
+.btn{
+    font-family: "Playwrite DE SAS Guides", cursive;
+    margin-top: 20px;
+    height:40px;
+    width:120px;
+    background-color: #FFF1D1;
+    color: #2E2910;
+    border:none;
+
+    transition:all 0.3s;
+}
+.btn-2{
+    font-family: "Playwrite DE SAS Guides", cursive;
+    height:40px;
+    width:120px;
+    background-color: #FFF1D1;
+    color: #2E2910;
+    border:none;
+
+    transition: all 0.3s;
+}
+section{
+    height:100vh;
+    display:block;
+    font-size:2rem;
+}
+.projects{
+    display:flex;
+    color: #FFF1D1;
+    font-family: "Playwrite DE SAS", cursive;
+    margin-left:40px;
+}
+.skills{
+    display: inline-block;
+    color:#FFF1D1;
+    font-family: "Playwrite DE SAS", cursive;
+    margin-left:40px;
+
+}
+.card-container{
+    display:flex;
+    gap:40px;
+    margin-top: 0;
+    margin-left: 50px;
+    color:#FFF1D1;
+    font-family: "Playwrite DE SAS", cursive;
+
+    transition: all 0.3s;
+}
+.card-container > h5{
+    color:purple;
+}
+.card1{
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color:#2E2910;
+    height:300px;
+    width:350px;
+    background-color: bisque;
+}
+.card2{
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color:#2E2910;
+    height:300px;
+    width:350px;
+    background-color: bisque; 
+}
+.card1 > h5{
+    padding-top: 0; 
+}
+.card1 > p{
+    font-size: medium;
+    padding-top: 0;
+}
+.card2 > h5{
+    padding-top: 0;
+}
+.card2 > p {
+    font-size: medium;
+    padding-top: 0;
+}
+.card3{
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color:#2E2910;
+    height:300px;
+    width:350px;
+    background-color: bisque; 
+}
+.card3 > h5{
+    padding-top: 0;
+}
+.card3 > p {
+    font-size: medium;
+    padding-top: 0;
+}
+.stack{
+    color:#2E2910;
+    background-color: bisque;
+    height:300px;
+    width:700px;
+    padding:5px;
+    margin-left: 300px;
+    font-size: 25px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    font-family: "Playwrite DE SAS", cursive;
+}
+.high{
+    color:purple;
+    font-weight: bold;
+}
+.contact{
+    display: flex;
+    font-size: medium;
+    margin-top: 150px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: bisque;
+    height:50px;
+    padding-top:10px;
+    font-family: "Playwrite DE SAS", cursive;;
+}
+.contact > div{
+    margin-right: 30px;
+    margin-left:30px;
+}
+.github{
+    display:inline-block;
+    padding-right: 70px;
+}
+.card-container > div:hover{
+transform: scale(1.04);
+cursor:pointer;
+}
+.btn:hover{
+    transform: translateY(-7px) scale(1.2);
+    background-color: #FFFC8C;
+     box-shadow: 0px 5px 10px #FFFC8C;
+     cursor:pointer;
+}
+.btn-2:hover{
+    transform: translateY(-7px) scale(1.2);
+    background-color: #FFFC8C;
+    box-shadow: 0px 5px 10px #FFFC8C;
+    cursor:pointer;   
+}
+.btn:active{
+    transform: translateY(-1px);
+}
+
+@keyframes pullup{
+    from{
+        transform:translateY(-50px);
+    }
+    to{
+        transform:translateY(0px);
+    }
+}

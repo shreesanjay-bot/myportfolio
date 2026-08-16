@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS+Guides&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="scroll-container">
+<section id="section1">   
+     <div class="main">
+        <h1 class="name">HI, I'm SHREE SANJAY</h1>
+        <h3 class="role">Aspiring Software Developer!</h3>
+        <button onclick="document.getElementById('section2').scrollIntoView({behavior:'smooth'})" class="btn">My Works !</button>
+    </div>
+</section>
+<section id="section2">
+    <h2 class="projects">Projects</h2>
+    <div class="card-container">
+        <div class="card1">
+            <h5>
+                <a href="https://github.com/shreesanjay-bot/Speech_Emotion_Recognition">Speech Emotion Recognition System</a>
+            </h5>
+            <p>Developed a CNN and LSTM hybrid Machine learning model which predicts emotions from an array of 7 different emotions with great accuracy.Implemented this model in a web interface using Flask.</p>
+        </div>
+        <div class="card2">
+            <h5>
+                <a href="#">Titanic Dataset Analysis</a>
+            </h5>     
+            <p>Analysed and found key variables about the famous titanic ship wreck and found co-relations between probability of survival and other variables like gender age and deck </p>      
+        </div>
+        <div class="card3" >
+            <h5>
+                <a href="https://shreesanjay-bot.github.io/projects/">Tic Tac Toe</a>
+            </h5>
+            <p>Built a very simple but effective and foundationally strong Tic Tac Toe game using HTML,CSS and JavaScript. Building this game thought me the basic skills of web development.</p>
+        </div>
+    </div>
+    <div class="btnDiv">
+        <button onclick="document.getElementById('section3').scrollIntoView({behavior:'smooth'})" class="btn-2">Skills</button>
+    </div>
+     
+</section>
+<section id="section3">
+    <h2 class="skills">Skills</h2>
+    <div class="stack">
+        <p><span class="high">Programming Languages:</span> Python, JavaScript and C.</p>
+        <p><span class="high">Frameworks:</span> Node.js,Express.js,React.js and Flask.</p>
+        <p><span class="high">IDE:</span>Vs Code.</p>
+        <p><span class="high">Version Control & Api testing:</span> Git, Github and Postman.</p>
+        <p><span class="high">Databases:</span> PostgreSql and MongoDb.</p>
+    </div>
+    <footer>
+    <div class="contact">
+            <div><a href="#">shreesanjay278@gmail.com</a></div>
+            <div class="github"><a href="#">Github</a></div>
+            <div><a href="#">LinkedIn</a></div>
+    </div>
+    </footer>
+</section>
+</main>
+</body>
+</html>
